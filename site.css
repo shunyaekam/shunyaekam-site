@@ -1,0 +1,8 @@
+.switch, .meta { font-size: small; }
+main { max-width: 48rem; overflow-wrap: break-word; }
+.identity, .social { display: flex; align-items: center; gap: .5rem; }
+.identity { flex-wrap: wrap; }
+.social a { display: flex; padding: 4px; color: inherit; }
+article + article { margin-top: 1.25rem; }
+h3, article p { margin: .25rem 0; }
+article p + p { margin-top: .75em; }
